@@ -1,0 +1,12 @@
+{
+	"id": "yuewen-word-count",
+	"name": "阅文字数统计",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "模拟阅文作家助手的字数统计规则",
+	"author": "User",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
+
